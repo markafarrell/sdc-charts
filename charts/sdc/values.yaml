@@ -9,7 +9,7 @@ apiServer:
   image:
     registry: ghcr.io
     repository: sdcio/config-server-api-server
-    tag: "v0.0.62"
+    tag: "v0.0.63"
     pullPolicy: IfNotPresent
 
   serviceAccount:
@@ -45,7 +45,7 @@ controller:
   image:
     registry: ghcr.io
     repository: sdcio/config-server-controller
-    tag: "v0.0.62"
+    tag: "v0.0.63"
     pullPolicy: IfNotPresent
 
   serviceAccount:
@@ -90,7 +90,7 @@ dataServer:
     image:
       registry: ghcr.io
       repository: sdcio/config-server-controller
-      tag: "v0.0.62"
+      tag: "v0.0.63"
       pullPolicy: IfNotPresent
     env:
       PPROF_PORT: "8081"
@@ -126,7 +126,7 @@ dataServer:
     image:
       registry: ghcr.io
       repository: sdcio/data-server
-      tag: "v0.0.75"
+      tag: "v0.0.76"
       pullPolicy: IfNotPresent
     env: {}
     extraArgs: {}
