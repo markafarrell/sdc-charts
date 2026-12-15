@@ -1,5 +1,5 @@
 ---
-apiVersion: config.sdcio.dev/v1alpha1
+apiVersion: config.sdcio.dev/v1
 kind: ConfigSet
 metadata:
   name: customer
