@@ -1,6 +1,6 @@
 
 ---
-apiVersion: inv.sdcio.dev/v1alpha1
+apiVersion: inv.sdcio.dev/v1
 kind: TargetConnectionProfile
 metadata:
   name: test-sros-netconf
@@ -15,7 +15,7 @@ spec:
   operationWithNS: true
 
 ---
-apiVersion: inv.sdcio.dev/v1alpha1
+apiVersion: inv.sdcio.dev/v1
 kind: TargetSyncProfile
 metadata:
   name: test-sros-netconf-getconfig
@@ -35,7 +35,7 @@ spec:
     interval: 10s
 
 ---
-apiVersion: inv.sdcio.dev/v1alpha1
+apiVersion: inv.sdcio.dev/v1
 kind: DiscoveryRule
 metadata:
   name: sros-dr-static
